@@ -1,0 +1,20 @@
+@import 'tailwindcss';
+@plugin "daisyui" {
+    themes: halloween, wireframe
+     
+}
+
+
+:root {
+--press-start-2p: "Press Start 2P", system-ui;
+--inter: "Inter", sans-serif;
+--roboto: "Roboto", sans-serif;
+}
+@custom-variant short  (@media(max-height: 900px));
+
+@theme {
+    --font-press-start-2p: var(--press-start-2p);
+    --font-inter: var(--inter);
+    --font-roboto: var(--roboto);
+}
+
