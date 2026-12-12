@@ -3,8 +3,9 @@ import BoardCube from './common/boardCube'
 import { useInferBoardMapper, useIsThinking } from '../../store/xoxo/xoxo.store.selector'
 import Thinking from './common/thinking'
 import useXoxo from '../../hook/useXoxo'
+import useComputering from '../../hook/useComputer'
 
-
+ 
 export default function GameBoard() {
     //STORE  
     const inferBoardMapper = useInferBoardMapper()
@@ -21,6 +22,8 @@ export default function GameBoard() {
         boardSize,
         isWinner
     } = useXoxo()
+
+    useComputering()
 
 
     //EFFECT
