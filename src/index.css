@@ -1,20 +1,210 @@
 @import 'tailwindcss';
-@plugin "daisyui" {
-    themes: halloween, wireframe
-     
-}
+@import '@fontsource/instrument-serif/latin-400.css';
 
-
+/* Jetons de couleur : clair par défaut, sombre selon le système ou le choix de l'utilisateur. */
 :root {
---press-start-2p: "Press Start 2P", system-ui;
---inter: "Inter", sans-serif;
---roboto: "Roboto", sans-serif;
+  --bg: #fbfbfd;
+  --fg: #1d1d1f;
+  --muted: #5f5f64;
+  --line: #d9d9de;
+  --surface: #f2f2f5;
+  --accent: #c2410c;
+  color-scheme: light;
 }
-@custom-variant short  (@media(max-height: 900px));
-
-@theme {
-    --font-press-start-2p: var(--press-start-2p);
-    --font-inter: var(--inter);
-    --font-roboto: var(--roboto);
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #0b0b0d;
+    --fg: #f5f5f7;
+    --muted: #a1a1a6;
+    --line: #2e2e33;
+    --surface: #151518;
+    --accent: #ff8a5b;
+    color-scheme: dark;
+  }
+}
+:root[data-theme='dark'] {
+  --bg: #0b0b0d;
+  --fg: #f5f5f7;
+  --muted: #a1a1a6;
+  --line: #2e2e33;
+  --surface: #151518;
+  --accent: #ff8a5b;
+  color-scheme: dark;
 }
 
+@theme inline {
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-surface: var(--surface);
+  --color-accent: var(--accent);
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, system-ui, sans-serif;
+  --font-display: 'Instrument Serif', 'Iowan Old Style', Georgia, serif;
+}
+
+@layer base {
+  html {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-size-adjust: 100%;
+  }
+  body {
+    min-height: 100dvh;
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  main:focus {
+    outline: none;
+  }
+  button {
+    cursor: pointer;
+    font: inherit;
+  }
+  button:disabled,
+  [aria-disabled='true'] {
+    cursor: default;
+  }
+  dialog {
+    color: inherit;
+  }
+}
+
+@layer components {
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.75rem;
+    padding: 0 1.5rem;
+    border-radius: 999px;
+    background: var(--fg);
+    color: var(--bg);
+    font-weight: 500;
+    transition: opacity 0.15s;
+  }
+  .pill:hover {
+    opacity: 0.85;
+  }
+  .text-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 2.75rem;
+    padding: 0 0.25rem;
+    color: var(--fg);
+    transition: color 0.15s;
+  }
+  .text-btn:hover:not(:disabled) {
+    color: var(--accent);
+  }
+  .text-btn:disabled {
+    color: var(--muted);
+    opacity: 0.6;
+  }
+  .field {
+    width: 100%;
+    min-height: 2.75rem;
+    padding: 0 0.75rem;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    color: var(--fg);
+    border-radius: 0;
+  }
+  .field:focus-visible {
+    border-bottom-color: var(--accent);
+    outline-offset: 2px;
+  }
+
+  /* Plateau : filets d'un pixel, sans cadre extérieur. */
+  .board {
+    display: grid;
+    gap: 1px;
+    background: var(--line);
+    width: 100%;
+    max-width: 26rem;
+    margin-inline: auto;
+  }
+  .cell {
+    aspect-ratio: 1;
+    display: grid;
+    place-items: center;
+    background: var(--bg);
+    color: var(--fg);
+    border: 0;
+    padding: 12%;
+    transition: background 0.15s;
+  }
+  .cell:hover:not([aria-disabled='true']) {
+    background: var(--surface);
+  }
+  .cell[data-win='true'] {
+    color: var(--accent);
+    background: var(--surface);
+  }
+  .cell:focus-visible {
+    outline-offset: -4px;
+  }
+  .mark {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 5;
+    stroke-linecap: round;
+  }
+  .mark .stroke {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+    animation: draw 0.28s ease-out both;
+  }
+  .mark .stroke + .stroke {
+    animation-delay: 0.14s;
+  }
+  .sr-only-focusable:not(:focus) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  dialog.sheet {
+    margin: 0 0 0 auto;
+    height: 100dvh;
+    max-height: none;
+    width: min(26rem, 100vw);
+    background: var(--bg);
+    border-left: 1px solid var(--line);
+    padding: 0;
+  }
+  dialog.sheet::backdrop {
+    background: color-mix(in srgb, var(--bg) 60%, transparent);
+    backdrop-filter: blur(6px);
+  }
+}
+
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-delay: 0s !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

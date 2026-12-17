@@ -1,0 +1,190 @@
+{
+  "app": { "name": "Tic Tac Toe", "tagline": "Tic tac toe on 3×3, 4×4 and 5×5 boards" },
+  "nav": {
+    "main": "Main navigation",
+    "skip": "Skip to content",
+    "home": "Home",
+    "play": "Play",
+    "guide": "Guide",
+    "settings": "Settings",
+    "theme": "Theme"
+  },
+  "home": {
+    "title": "Tic tac toe, nothing else.",
+    "lead": "Play the computer or a friend on a 3×3, 4×4 or 5×5 board. No account, no ads: your settings and scores stay in your browser.",
+    "play": "Play",
+    "guide": "Read the guide"
+  },
+  "game": {
+    "title": "Game",
+    "board": "Game board, {size} by {size}",
+    "cell": "Row {row}, column {col}: {state}",
+    "empty": "empty",
+    "turn": "{name}’s turn ({mark})",
+    "thinking": "{name} is thinking…",
+    "won": "{name} wins the round",
+    "draw": "Draw",
+    "newRound": "Next round",
+    "restart": "Restart",
+    "undo": "Undo move",
+    "settings": "Settings",
+    "score": "Score",
+    "stats": "Statistics for this setup",
+    "wins": "Wins",
+    "draws": "Draws",
+    "streak": "Current streak",
+    "best": "Best streak",
+    "noGames": "No finished round for this setup yet.",
+    "config": "{size}×{size}, {k} in a row, {opponent}",
+    "vsAi": "vs computer ({level})",
+    "vsHuman": "two players",
+    "starts": "{name} starts",
+    "keyboard": "Keyboard: arrow keys to move, Enter or Space to play."
+  },
+  "players": { "p1": "Player 1", "p2": "Player 2", "computer": "Computer" },
+  "levels": { "easy": "Easy", "medium": "Medium", "high": "Hard" },
+  "settings": {
+    "title": "Settings",
+    "close": "Close",
+    "relaunch": "Changing the opponent, board, line length, level or symbol restarts the current round.",
+    "mode": "Opponent",
+    "modeAi": "Computer",
+    "modePvp": "A friend",
+    "level": "Computer level",
+    "names": "Nicknames",
+    "name1": "Player 1 nickname",
+    "name2": "Player 2 nickname",
+    "save": "Save",
+    "saved": "Nickname saved.",
+    "symbol": "Player 1 symbol",
+    "size": "Board size",
+    "winLength": "Line needed to win",
+    "winLengthValue": "{k} cells",
+    "theme": "Theme",
+    "themeSystem": "System",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "language": "Language",
+    "resetStats": "Reset statistics for this setup",
+    "confirmReset": "Reset statistics for this setup?",
+    "yes": "Yes, erase",
+    "no": "Cancel",
+    "errors": {
+      "empty": "Enter a nickname.",
+      "tooLong": "15 characters maximum.",
+      "invalid": "Letters, digits, spaces, apostrophe, hyphen and dot only."
+    }
+  },
+  "guide": {
+    "title": "Quick guide",
+    "lead": "The rules, the available boards and a few tips to play better.",
+    "nav": "Guide contents",
+    "sections": [
+      {
+        "id": "boardsize3",
+        "title": "3×3 board",
+        "paragraphs": [
+          "Tic tac toe is a two-player game on a 3×3 grid. Players take turns placing their symbol, X or O, in an empty cell. The first to line up 3 symbols wins.",
+          "There are 8 ways to win: 3 rows, 3 columns and 2 diagonals."
+        ],
+        "list": [
+          "Player 1 starts the first round, then the first move alternates every round.",
+          "A played cell can no longer change.",
+          "If all 9 cells are filled with no line, the round is a draw."
+        ],
+        "combos": true,
+        "tipsTitle": "A few tips",
+        "tips": [
+          "Take the centre: it belongs to 4 winning lines.",
+          "Corners beat edges (3 lines against 2).",
+          "Block your opponent as soon as they have 2 in a line and a free cell.",
+          "Never miss your own winning move."
+        ]
+      },
+      {
+        "id": "boardsize4",
+        "title": "4×4 board",
+        "paragraphs": [
+          "The board has 16 cells. By default you need 4 in a line: there are 10 winning lines (4 rows, 4 columns, 2 diagonals). Draws are common.",
+          "In the settings you can reduce the line to 3 cells for a more tactical game."
+        ],
+        "list": [
+          "The 4 central cells are the most useful.",
+          "Watch for 3 symbols in a line with a free cell."
+        ]
+      },
+      {
+        "id": "boardsize5",
+        "title": "5×5 board",
+        "paragraphs": [
+          "The board has 25 cells. By default you need 5 in a line: 12 winning lines (5 rows, 5 columns, 2 diagonals). The line can be reduced to 3 or 4 cells in the settings."
+        ],
+        "list": [
+          "The central 3×3 square matters most.",
+          "Build several lines at once, then complete the last one."
+        ]
+      }
+    ],
+    "termsTitle": "Glossary",
+    "terms": [
+      { "term": "Turn", "meaning": "Whose move it is (X or O)." },
+      { "term": "Move", "meaning": "Placing your symbol in an empty cell." },
+      { "term": "Win", "meaning": "Lining up the required number of symbols." },
+      { "term": "Draw", "meaning": "All cells are filled and nobody won." },
+      { "term": "Block", "meaning": "Stopping your opponent from completing a line." },
+      { "term": "Fork", "meaning": "Creating two threats at once: your opponent can only block one." }
+    ],
+    "statesTitle": "Round states",
+    "states": [
+      { "state": "Playing", "meaning": "The round goes on, the turn is shown under the board." },
+      { "state": "Thinking", "meaning": "The computer is choosing its move." },
+      { "state": "Win", "meaning": "The winning line is highlighted and the score is updated." },
+      { "state": "Draw", "meaning": "The round is a draw; it is counted in the statistics." }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      { "q": "Who goes first?", "a": "Player 1 starts the first round, then the first move alternates every round. Each player keeps their symbol, X or O." },
+      { "q": "Can I play alone?", "a": "Yes, against the computer, with three levels: easy, medium and hard." },
+      { "q": "What if all cells are filled?", "a": "It is a draw: nobody wins." },
+      { "q": "Can I play in the same cell twice?", "a": "No, a move is final. You can however undo your last move while the round is not over." },
+      { "q": "Is there a perfect strategy?", "a": "On 3×3, yes: with perfect play on both sides the game is always a draw. The computer’s hard level never loses on 3×3." },
+      { "q": "Can the first player force a win?", "a": "Not on 3×3: with perfect play the game is a draw." },
+      { "q": "What is the difference between 3×3, 4×4 and 5×5?", "a": "The board size and the line to complete: 3, 4 or 5 cells by default. The 4×4 and 5×5 boards also allow a shorter line." },
+      { "q": "Which board should I start with?", "a": "The 3×3: it is the simplest to learn the basics." },
+      { "q": "What is the most important cell?", "a": "On 3×3, the centre. On 4×4, the 4 central cells. On 5×5, the central 3×3 square." },
+      { "q": "What is a fork?", "a": "Creating two threats at once: your opponent can only block one, and you win with the other." },
+      { "q": "Can I play with the keyboard?", "a": "Yes: arrow keys move around the board, Enter or Space plays the cell." },
+      { "q": "Is my data sent anywhere?", "a": "No. Settings and statistics are stored in your browser only and nothing is transmitted." }
+    ]
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This page does not exist or has moved.",
+    "back": "Back to home"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "text": "The page could not be displayed. Your settings are kept.",
+    "retry": "Reload"
+  },
+  "seo": {
+    "home": {
+      "title": "Tic tac toe online: 3×3, 4×4 and 5×5, vs computer or two players",
+      "description": "Play tic tac toe for free on a 3×3, 4×4 or 5×5 board, against the computer (3 levels) or with a friend. No account, works offline."
+    },
+    "game": {
+      "title": "Play tic tac toe | Tic Tac Toe",
+      "description": "Start a game: choose the board size, the line length and the computer level, or play with a friend."
+    },
+    "guide": {
+      "title": "Tic tac toe guide: rules, boards and tips | Tic Tac Toe",
+      "description": "The rules of tic tac toe on 3×3, 4×4 and 5×5, a glossary, strategy tips and answers to frequent questions."
+    },
+    "notFound": {
+      "title": "Page not found | Tic Tac Toe",
+      "description": "The requested page does not exist."
+    }
+  },
+  "footer": { "text": "© {year} Tic Tac Toe, free game by Neel MJ (github.com/MJoel-Neel)" },
+  "a11y": { "mark": { "X": "cross", "O": "nought" } }
+}

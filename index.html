@@ -1,22 +1,43 @@
 <!doctype html>
-<html lang="en" data-theme="halloween">
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="/theme-init.js"></script>
 
-<head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tic Tac Toe</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Press+Start+2P&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
-    rel="stylesheet">
+    <!--@page-meta-->
+    <title>Morpion en ligne : 3×3, 4×4 et 5×5, contre l’ordinateur ou à deux</title>
+    <meta name="description" content="Jouez gratuitement au morpion sur une grille de 3×3, 4×4 ou 5×5, contre l’ordinateur (3 niveaux) ou à deux. Sans compte, utilisable hors ligne." />
+    <!--@/page-meta-->
 
-</head>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Morpion" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:title" content="Morpion en ligne : 3×3, 4×4 et 5×5, contre l’ordinateur ou à deux" />
+    <meta property="og:description" content="Jouez gratuitement au morpion sur une grille de 3×3, 4×4 ou 5×5, contre l’ordinateur (3 niveaux) ou à deux. Sans compte, utilisable hors ligne." />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Morpion : une grille de 3×3 avec des croix et des ronds" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Morpion en ligne : 3×3, 4×4 et 5×5, contre l’ordinateur ou à deux" />
+    <meta name="twitter:description" content="Jouez gratuitement au morpion sur une grille de 3×3, 4×4 ou 5×5, contre l’ordinateur (3 niveaux) ou à deux. Sans compte, utilisable hors ligne." />
 
-<body>
-  <div id="root"></div>
-  <script type="module" src="/src/main.tsx"></script>
-</body>
+    <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0b0d" media="(prefers-color-scheme: dark)" />
 
+    <!-- Favicons provisoires : voir README pour les remplacer -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+  </head>
+
+  <body>
+    <div id="root"><!--@prerender--></div>
+    <noscript>Ce jeu a besoin de JavaScript pour fonctionner. This game needs JavaScript to run.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>

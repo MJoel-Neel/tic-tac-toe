@@ -1,0 +1,190 @@
+{
+  "app": { "name": "Morpion", "tagline": "Le morpion en 3×3, 4×4 et 5×5" },
+  "nav": {
+    "main": "Navigation principale",
+    "skip": "Aller au contenu",
+    "home": "Accueil",
+    "play": "Jouer",
+    "guide": "Guide",
+    "settings": "Réglages",
+    "theme": "Thème"
+  },
+  "home": {
+    "title": "Le morpion, sans détour.",
+    "lead": "Affrontez l’ordinateur ou un ami sur une grille de 3×3, 4×4 ou 5×5. Aucun compte, aucune publicité : vos réglages et vos scores restent dans votre navigateur.",
+    "play": "Jouer",
+    "guide": "Lire le guide"
+  },
+  "game": {
+    "title": "Partie",
+    "board": "Plateau de jeu, {size} sur {size}",
+    "cell": "Ligne {row}, colonne {col} : {state}",
+    "empty": "vide",
+    "turn": "Au tour de {name} ({mark})",
+    "thinking": "{name} réfléchit…",
+    "won": "{name} remporte la manche",
+    "draw": "Égalité",
+    "newRound": "Manche suivante",
+    "restart": "Recommencer",
+    "undo": "Annuler le coup",
+    "settings": "Réglages",
+    "score": "Score",
+    "stats": "Statistiques de cette configuration",
+    "wins": "Victoires",
+    "draws": "Égalités",
+    "streak": "Série en cours",
+    "best": "Meilleure série",
+    "noGames": "Aucune manche terminée pour cette configuration.",
+    "config": "{size}×{size}, {k} alignés, {opponent}",
+    "vsAi": "contre l’ordinateur ({level})",
+    "vsHuman": "à deux",
+    "starts": "{name} commence",
+    "keyboard": "Clavier : flèches pour se déplacer, Entrée ou Espace pour jouer."
+  },
+  "players": { "p1": "Joueur 1", "p2": "Joueur 2", "computer": "Ordinateur" },
+  "levels": { "easy": "Facile", "medium": "Moyen", "high": "Difficile" },
+  "settings": {
+    "title": "Réglages",
+    "close": "Fermer",
+    "relaunch": "Modifier la partie, la grille, l’alignement, le niveau ou le symbole relance la manche en cours.",
+    "mode": "Adversaire",
+    "modeAi": "Ordinateur",
+    "modePvp": "Un ami",
+    "level": "Niveau de l’ordinateur",
+    "names": "Pseudos",
+    "name1": "Pseudo du joueur 1",
+    "name2": "Pseudo du joueur 2",
+    "save": "Enregistrer",
+    "saved": "Pseudo enregistré.",
+    "symbol": "Symbole du joueur 1",
+    "size": "Taille de la grille",
+    "winLength": "Alignement pour gagner",
+    "winLengthValue": "{k} cases",
+    "theme": "Thème",
+    "themeSystem": "Système",
+    "themeLight": "Clair",
+    "themeDark": "Sombre",
+    "language": "Langue",
+    "resetStats": "Remettre à zéro les statistiques de cette configuration",
+    "confirmReset": "Remettre à zéro les statistiques de cette configuration ?",
+    "yes": "Oui, effacer",
+    "no": "Annuler",
+    "errors": {
+      "empty": "Saisissez un pseudo.",
+      "tooLong": "15 caractères au maximum.",
+      "invalid": "Lettres, chiffres, espaces, apostrophe, tiret et point uniquement."
+    }
+  },
+  "guide": {
+    "title": "Guide rapide",
+    "lead": "Les règles, les grilles disponibles et quelques conseils pour mieux jouer.",
+    "nav": "Sommaire du guide",
+    "sections": [
+      {
+        "id": "boardsize3",
+        "title": "Grille 3×3",
+        "paragraphs": [
+          "Le morpion se joue à deux sur une grille de 3×3. À tour de rôle, chacun place son symbole, X ou O, dans une case vide. Le premier qui aligne 3 symboles gagne.",
+          "Il existe 8 façons de gagner : 3 lignes, 3 colonnes et 2 diagonales."
+        ],
+        "list": [
+          "Le joueur 1 commence la première manche, puis la main alterne à chaque manche.",
+          "Une case jouée ne peut plus changer.",
+          "Si les 9 cases sont remplies sans alignement, la manche est nulle."
+        ],
+        "combos": true,
+        "tipsTitle": "Quelques conseils",
+        "tips": [
+          "Prenez le centre : c’est la case qui appartient à 4 lignes gagnantes.",
+          "Les coins valent mieux que les bords (3 lignes contre 2).",
+          "Bloquez l’adversaire dès qu’il a 2 symboles alignés et une case libre.",
+          "Ne manquez pas votre propre coup gagnant."
+        ]
+      },
+      {
+        "id": "boardsize4",
+        "title": "Grille 4×4",
+        "paragraphs": [
+          "La grille compte 16 cases. Par défaut il faut aligner 4 symboles : il y a 10 lignes gagnantes (4 lignes, 4 colonnes, 2 diagonales). Les égalités y sont fréquentes.",
+          "Dans les réglages, vous pouvez ramener l’alignement à 3 cases pour une partie plus tactique."
+        ],
+        "list": [
+          "Les 4 cases centrales sont les plus utiles.",
+          "Surveillez les alignements de 3 symboles avec une case libre."
+        ]
+      },
+      {
+        "id": "boardsize5",
+        "title": "Grille 5×5",
+        "paragraphs": [
+          "La grille compte 25 cases. Par défaut il faut aligner 5 symboles : 12 lignes gagnantes (5 lignes, 5 colonnes, 2 diagonales). L’alignement peut être réduit à 3 ou 4 cases dans les réglages."
+        ],
+        "list": [
+          "Le carré central de 3×3 cases est le plus important.",
+          "Construisez plusieurs lignes en même temps, puis complétez la dernière."
+        ]
+      }
+    ],
+    "termsTitle": "Vocabulaire",
+    "terms": [
+      { "term": "Tour", "meaning": "Le joueur dont c’est le moment de jouer (X ou O)." },
+      { "term": "Coup", "meaning": "Placer son symbole dans une case vide." },
+      { "term": "Victoire", "meaning": "Aligner le nombre de symboles requis." },
+      { "term": "Égalité", "meaning": "Toutes les cases sont remplies et personne n’a gagné." },
+      { "term": "Blocage", "meaning": "Empêcher l’adversaire de compléter une ligne." },
+      { "term": "Fourchette", "meaning": "Créer deux menaces à la fois : l’adversaire ne peut en bloquer qu’une." }
+    ],
+    "statesTitle": "États d’une manche",
+    "states": [
+      { "state": "En cours", "meaning": "La manche continue, le tour est indiqué sous le plateau." },
+      { "state": "Réflexion", "meaning": "L’ordinateur choisit son coup." },
+      { "state": "Victoire", "meaning": "La ligne gagnante est surlignée et le score est mis à jour." },
+      { "state": "Égalité", "meaning": "La manche est nulle ; elle est comptée dans les statistiques." }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      { "q": "Qui commence ?", "a": "Le joueur 1 commence la première manche, puis la main alterne à chaque manche. Chaque joueur garde son symbole, X ou O." },
+      { "q": "Puis-je jouer seul ?", "a": "Oui, contre l’ordinateur, avec trois niveaux : facile, moyen et difficile." },
+      { "q": "Que se passe-t-il si toutes les cases sont remplies ?", "a": "C’est une égalité : personne ne gagne." },
+      { "q": "Puis-je jouer deux fois dans la même case ?", "a": "Non, un coup est définitif. Vous pouvez en revanche annuler votre dernier coup tant que la manche n’est pas terminée." },
+      { "q": "Existe-t-il une stratégie parfaite ?", "a": "En 3×3, oui : avec un jeu parfait des deux côtés, la partie est toujours nulle. Le niveau difficile de l’ordinateur ne perd jamais en 3×3." },
+      { "q": "Le premier joueur peut-il forcer la victoire ?", "a": "Pas en 3×3 : avec un jeu parfait, la partie reste nulle." },
+      { "q": "Quelle différence entre 3×3, 4×4 et 5×5 ?", "a": "La taille de la grille et l’alignement à réaliser : 3, 4 ou 5 cases par défaut. Les grilles 4×4 et 5×5 permettent aussi un alignement plus court." },
+      { "q": "Par quelle grille commencer ?", "a": "Par la 3×3, la plus simple pour apprendre les bases." },
+      { "q": "Quelle est la case la plus importante ?", "a": "En 3×3, le centre. En 4×4, les 4 cases centrales. En 5×5, le carré central de 3×3 cases." },
+      { "q": "Qu’est-ce qu’une fourchette ?", "a": "Créer deux menaces en même temps : l’adversaire ne peut en bloquer qu’une, et vous gagnez avec l’autre." },
+      { "q": "Peut-on jouer au clavier ?", "a": "Oui : les flèches déplacent le curseur sur la grille, Entrée ou Espace joue la case." },
+      { "q": "Mes données sont-elles envoyées quelque part ?", "a": "Non. Réglages et statistiques sont enregistrés uniquement dans votre navigateur et aucune donnée n’est transmise." }
+    ]
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "text": "Cette page n’existe pas ou a été déplacée.",
+    "back": "Retour à l’accueil"
+  },
+  "error": {
+    "title": "Une erreur est survenue",
+    "text": "La page n’a pas pu s’afficher. Vos réglages sont conservés.",
+    "retry": "Recharger"
+  },
+  "seo": {
+    "home": {
+      "title": "Morpion en ligne : 3×3, 4×4 et 5×5, contre l’ordinateur ou à deux",
+      "description": "Jouez gratuitement au morpion sur une grille de 3×3, 4×4 ou 5×5, contre l’ordinateur (3 niveaux) ou à deux. Sans compte, utilisable hors ligne."
+    },
+    "game": {
+      "title": "Jouer au morpion | Morpion",
+      "description": "Lancez une partie de morpion : choisissez la taille de la grille, l’alignement, le niveau de l’ordinateur ou jouez à deux."
+    },
+    "guide": {
+      "title": "Guide du morpion : règles, grilles et conseils | Morpion",
+      "description": "Les règles du morpion en 3×3, 4×4 et 5×5, le vocabulaire, des conseils de stratégie et les réponses aux questions fréquentes."
+    },
+    "notFound": {
+      "title": "Page introuvable | Morpion",
+      "description": "La page demandée n’existe pas."
+    }
+  },
+  "footer": { "text": "© {year} Morpion, jeu gratuit par Neel MJ (github.com/MJoel-Neel)" },
+  "a11y": { "mark": { "X": "croix", "O": "rond" } }
+}

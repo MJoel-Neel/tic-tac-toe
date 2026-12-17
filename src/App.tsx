@@ -1,9 +1,0 @@
-import { RouterProvider } from 'react-router'
-import { router } from './routes/xoxo.routes.js'
-
-function App() {
-
-  return <RouterProvider router={router} />
-}
-
-export default App
